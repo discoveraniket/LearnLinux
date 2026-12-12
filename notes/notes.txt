@@ -1,0 +1,18 @@
+Basic linux command format:
+command [options] [arguments] - always separated by spaces
+For example: ls -la /home/aniket
+
+ls = command
+-la = options (modify how the command behaves)
+/home/aniket = argument (the target what it acts on)
+
+-l = long
+-a = all (includes hidden items)
+---
+At the start of a practice session, you just run:
+script -f ~/Code/Linux/LearnLinux/sandbox/session.log
+
+done, read sandbox/session.log 
+Type `exit` when done
+
+`tmux` is a terminal multiplexer.
